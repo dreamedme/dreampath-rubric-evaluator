@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dreampath-rubric-evaluator"
+version = "2.0.0"
+description = "EdMe AI DreamPath v2.0 — 5-Agent Adversarial Rubric Evaluator and Deterministic Sandbox Telemetry Scorer"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+  {name = "Anton S. Pankratov", email = "to@bfb.one"}
+]
+keywords = ["ai-education", "rubric-evaluation", "multi-agent", "code-sandbox", "edtech", "llm-judge"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
